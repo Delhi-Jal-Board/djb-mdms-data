@@ -893,7 +893,8 @@
             "propertyCategory": "Institutional",
             "waterConnectionUsageType": "Bulk",
             "questions": [
-                "numberOfBeds"
+                "numberOfBeds",
+                "opdArea"
             ],
             "active": true,
             "demandNormCode": "C-4",
@@ -908,7 +909,8 @@
             "propertyCategory": "Institutional",
             "waterConnectionUsageType": "Bulk",
             "questions": [
-                "numberOfBeds"
+                "numberOfBeds",
+                "opdArea"
             ],
             "active": true,
             "demandNormCode": "C-4",
