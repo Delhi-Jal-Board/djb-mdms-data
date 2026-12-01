@@ -3,53 +3,53 @@
     "moduleName": "ws-services-calculation",
     "MeterMake": [
         {
-            "name": "Anand Asahi",
-            "code": "ANAND_ASAHI",
+            "name": "DASMESH/DMB",
+            "code": "DASMESH_DMB",
             "active": true
         },
         {
-            "name": "Arad",
-            "code": "ARAD",
-            "active": true
-        },
-        {
-            "name": "Baylan",
-            "code": "BAYLAN",
-            "active": true
-        },
-        {
-            "name": "Crescent",
-            "code": "CRESCENT",
-            "active": true
-        },
-        {
-            "name": "Dasmesh / DMB",
-            "code": "DASMESH",
-            "active": true
-        },
-        {
-            "name": "Fedrel",
-            "code": "FEDREL",
-            "active": true
-        },
-        {
-            "name": "Itron",
-            "code": "ITRON",
-            "active": true
-        },
-        {
-            "name": "Konark",
+            "name": "KONARK",
             "code": "KONARK",
             "active": true
         },
         {
-            "name": "Kranti",
-            "code": "KRANTI",
+            "name": "BAYLAN/TK-23",
+            "code": "BAYLAN_TK-23",
             "active": true
         },
         {
-            "name": "Teksan",
-            "code": "TEKSAN",
+            "name": "ITRON CG",
+            "code": "ITRON_CG",
+            "active": true
+        },
+        {
+            "name": "KRANTI-KBMG+",
+            "code": "KRANTI-KBMG+",
+            "active": true
+        },
+        {
+            "name": "KRANTI-ULTRA-G",
+            "code": "KRANTI-ULTRA-G",
+            "active": true
+        },
+        {
+            "name": "CRESCENT-CDM",
+            "code": "CRESCENT_CDM",
+            "active": true
+        },
+        {
+            "name": "BELANTO",
+            "code": "BELANTO",
+            "active": true
+        },
+        {
+            "name": "FEDREL FM-105",
+            "code": "FEDREL_FM-105",
+            "active": true
+        },
+        {
+            "name": "GLOB TECH",
+            "code": "GLOB_TECH",
             "active": true
         },
         {
