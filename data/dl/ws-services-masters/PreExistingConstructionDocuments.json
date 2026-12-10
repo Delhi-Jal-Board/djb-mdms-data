@@ -1,0 +1,46 @@
+{
+  "tenantId": "dl",
+  "moduleName": "ws-services-masters",
+  "PreExistingConstructionDocuments": [
+    {
+      "code": "OWNER.PRE_EXISTING_CONSTRUCTION",
+      "documentType": "OWNER",
+      "required": false,
+      "active": true,
+      "hasDropdown": true,
+      "dropdownData": [
+        {
+          "code": "OWNER.PRE_EXISTING_CONSTRUCTION.ELECTRICITY_CONNECTION_RECORDS_OR_OLD_BILLS",
+          "name": "Electricity connection records or old electricity bills",
+          "active": true
+        },
+        {
+          "code": "OWNER.PRE_EXISTING_CONSTRUCTION.COMPLETION_CERTIFICATE",
+          "name": "Completion Certificate",
+          "active": true
+        },
+        {
+          "code": "OWNER.PRE_EXISTING_CONSTRUCTION.OCCUPANCY_CERTIFICATE",
+          "name": "Occupancy Certificate, wherever applicable",
+          "active": true
+        },
+        {
+          "code": "OWNER.PRE_EXISTING_CONSTRUCTION.PROPERTY_TAX_ASSESSMENT_RECORDS",
+          "name": "Property tax assessment records",
+          "active": true
+        },
+        {
+          "code": "OWNER.PRE_EXISTING_CONSTRUCTION.PREVIOUS_WATER_OR_SEWER_CONNECTION_RECORDS",
+          "name": "Previous water or sewer connection records",
+          "active": true
+        },
+        {
+          "code": "OWNER.PRE_EXISTING_CONSTRUCTION.OTHER_DOCUMENTARY_EVIDENCE",
+          "name": "Any other reliable documentary evidence establishing the existence and extent of the corresponding built-up area",
+          "active": true
+        }
+      ],
+      "description": "Documents for establishing pre-existing construction (existence and extent of the built-up area at the relevant point of time)"
+    }
+  ]
+}
