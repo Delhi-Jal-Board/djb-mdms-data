@@ -21010,6 +21010,61 @@
     "serviceCode": "ws-services",
     "code": "null",
     "path": ""
+    },
+    {
+      "id": 3042,
+      "name": "Search Meter Reading",
+      "url": "/ws-calculator/meterAccount/_search",
+      "displayName": "Search Meter Reading",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "ws-calculator",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 3043,
+      "name": "Create Meter Reading",
+      "url": "/ws-calculator/meterAccount/_create",
+      "displayName": "Create Meter Reading",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "ws-calculator",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 3044,
+      "name": "register Meter Reading",
+      "url": "/ws-calculator/meterAccount/_register",
+      "displayName": "register Meter Reading",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "ws-calculator",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 3045,
+      "name": "bulkRegister Meter Reading",
+      "url": "/ws-calculator/meterAccount/_bulkRegister",
+      "displayName": "bulkRegister Meter Reading",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "ws-calculator",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 3046,
+      "name": "update Meter Reading",
+      "url": "/ws-calculator/meterAccount/_update",
+      "displayName": "update Meter Reading",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "ws-calculator",
+      "code": "null",
+      "path": ""
     }
   ]
 }
