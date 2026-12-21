@@ -55,7 +55,7 @@
         {
             "name": "Other",
             "code": "OTHER",
-            "active": true
+            "active": false
         }
     ]
 }
