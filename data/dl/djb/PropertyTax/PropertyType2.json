@@ -610,7 +610,23 @@
                 "rules": [
                     {
                         "answer": "YES",
-                        "categoryType": "Domestic"
+                        "followUpRule": {
+                            "mode": "QUESTION_BASED",
+                            "questionCode": "PROFESSIONAL_SERVICES_STAFF_STRENGTH",
+                            "question": "Total Staff Strength",
+                            "rules": [
+                                {
+                                    "answer": "LESS_THAN_5",
+                                    "label": "Total Staff Strength: Less than 5",
+                                    "categoryType": "Domestic"
+                                },
+                                {
+                                    "answer": "5_AND_MORE",
+                                    "label": "Total Staff Strength: 5 and More",
+                                    "categoryType": "Non-Domestic"
+                                }
+                            ]
+                        }
                     },
                     {
                         "answer": "NO",
