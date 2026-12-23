@@ -1,0 +1,27 @@
+{
+    "tenantId": "dl",
+    "moduleName": "ws-services-calculation",
+    "BillRound": [
+        {
+            "code": "NORMAL_BIMONTHLY",
+            "connectionType": "NORMAL",
+            "cycleType": "BIMONTHLY",
+            "monthsPerRound": 2,
+            "financialYearStartMonth": 4,
+            "billRoundStartDate": 7,
+            "roundCodeFormat": "YEAR_ROUND",
+            "active": true
+        },
+        {
+            "code": "BULK_MONTHLY",
+            "connectionType": "BULK",
+            "cycleType": "MONTHLY",
+            "monthsPerRound": 1,
+            "financialYearStartMonth": 4,
+            "billRoundStartDate": 7,
+            "roundCodeFormat": "PREFIX_ROUND_YEAR",
+            "roundPrefix": "B",
+            "active": true
+        }
+    ]
+}
