@@ -21065,6 +21065,17 @@
       "serviceCode": "ws-calculator",
       "code": "null",
       "path": ""
+    },
+    {
+    "id": 3047,
+    "name": "Validate DJB RMS KNO",
+    "url": "/ws-services/wc/rms/kno/_validate",
+    "displayName": "Validate DJB RMS KNO",
+    "orderNumber": 0,
+    "enabled": true,
+    "serviceCode": "ws-services",
+    "code": "null",
+    "path": ""
     }
   ]
 }
