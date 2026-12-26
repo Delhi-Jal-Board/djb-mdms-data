@@ -34422,6 +34422,18 @@
       "actionid": 3046,
       "actioncode": "",
       "tenantId": "dl"
+    },
+    {
+      "rolecode": "CITIZEN",
+      "actionid": 3047,
+      "actioncode": "",
+      "tenantId": "dl"
+    },
+    {
+      "rolecode": "EMPLOYEE",
+      "actionid": 3047,
+      "actioncode": "",
+      "tenantId": "dl"
     }
   ]
 }
