@@ -1738,6 +1738,70 @@
       "service": "watertanker",
       "code": "REQ10YRS2024",
       "financialYear": "2024-34"
-    }
+    },
+	{
+	"fromDate": 1396290600000,
+	"toDate": 1427826599999,
+	"periodCycle": "TWOYEARS",
+	"service": "WS",
+	"code": "WC2014",
+	"financialYear": "2014-15"
+  	},
+  	{
+	"fromDate": 1427826600000,
+	"toDate": 1459448999999,
+	"periodCycle": "TWOYEARS",
+	"service": "WS",
+	"code": "WC2015",
+	"financialYear": "2015-16"
+  	},
+  	{
+	"fromDate": 1459449000000,
+	"toDate": 1490984999999,
+	"periodCycle": "TWOYEARS",
+	"service": "WS",
+	"code": "WC2016",
+	"financialYear": "2016-17"
+  	},
+  	{
+	"fromDate": 1490985000000,
+	"toDate": 1522517399999,
+	"periodCycle": "TWOYEARS",
+	"service": "WS",
+	"code": "WC2017",
+	"financialYear": "2017-18"
+  	},
+  	{
+	"fromDate": 1522517400000,
+	"toDate": 1554056999999,
+	"periodCycle": "TWOYEARS",
+	"service": "WS",
+	"code": "WC2018",
+	"financialYear": "2018-19"
+  	},
+  	{
+	"fromDate": 1554057000000,
+	"toDate": 1585679399999,
+	"periodCycle": "TWOYEARS",
+	"service": "WS",
+	"code": "WC2019",
+	"financialYear": "2019-20"
+  	},
+  	{
+	"fromDate": 1743445800000,
+	"toDate": 1774981799999,
+	"periodCycle": "TWOYEARS",
+	"service": "WS",
+	"code": "WC2025",
+	"financialYear": "2025-26"
+  	},
+  	{
+	"fromDate": 1774981800000,
+	"toDate": 1806517799999,
+	"periodCycle": "TWOYEARS",
+	"service": "WS",
+	"code": "WC2026",
+	"financialYear": "2026-27"
+  	}
   ]
 }
